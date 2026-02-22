@@ -6,7 +6,7 @@
 ![License](https://img.shields.io/badge/License-Proprietary-red)
 ![Status](https://img.shields.io/badge/Status-Active%20Development-yellow)
 
-> **Note:** Source code for this project is held on a privately hosted Gitea instance per request of SumnerOne, who commissioned commercialization of this tool. While this project is not fully commercialized, the source will remain private.
+> **Note:** Source code for this project is held on a privately hosted Gitea instance per request of *SumnerOne*, who commissioned commercialization of this tool. While this project is not fully commercialized, the source will remain private.
 > This repository serves as a public-facing project reference.
 
 **Author:** Zach Reid | [zforgehub.dev](https://zforgehub.dev)
@@ -17,7 +17,7 @@
 
 The Address Book Converter is a cross-platform tool designed to convert and normalize address book files across multiple printer and copier manufacturers. It was originally developed internally and later commissioned for commercialization by SumnerOne.
 
-It supports both a modern GUI and a full CLI interface, integrates a robust licensing system, and can auto-update from a central server — making it deployable and maintainable at scale across a field technician workforce.
+It supports both a modern GUI and a full CLI interface, integrates a robust licensing system, and can auto-update from a central server, making it deployable and maintainable at scale across a field technician workforce.
 
 ---
 
@@ -27,7 +27,7 @@ Copier and printer setup technicians regularly deal with address book migrations
 
 - Technicians had to manually remember (or look up) the correct CSV format, headers, and encoding for each manufacturer
 - Manual conversion was error-prone and time-consuming, often taking an hour or more
-- Canon's proprietary `.ABK` format required finding a physical Canon device, importing the file, exporting a CSV, and then performing a full HDD wipe — a process that consumed roughly **3 hours per migration**
+- Canon's proprietary `.ABK` format required finding a physical Canon device, importing the file, exporting a CSV, and then performing a full HDD wipe, a process that consumed roughly **3 hours per migration**
 
 This tool eliminates all of that with a single interface that handles the conversion automatically, regardless of source or target manufacturer.
 
@@ -37,7 +37,7 @@ This tool eliminates all of that with a single interface that handles the conver
 
 ### Conversion
 - Converts and normalizes address book files between formats for multiple manufacturers
-- Handles Canon's `.ABK` format natively — no physical device required
+- Handles Canon's `.ABK` format natively, no physical device required
 
 ### Interface
 - Modern GUI built with **CustomTkinter**
@@ -51,7 +51,7 @@ This tool eliminates all of that with a single interface that handles the conver
 - License types supported:
   - Single activation
   - Multi-seat activation (enforced server-side)
-- Expiration and revocation handled gracefully — users are notified without hard crashes
+- Expiration and revocation handled gracefully, users are notified without hard crashes
 
 ### Auto-Updater
 - Standalone `updater` checks the server for the latest release
@@ -99,7 +99,7 @@ python main.py --input "input.csv" --manufacturer HP
 python main.py --help   # Full list of flags and options
 ```
 
-CLI mode uses the same conversion functions as the GUI — no feature disparity between interfaces.
+CLI mode uses the same conversion functions as the GUI, no feature disparity between interfaces.
 
 ---
 
@@ -111,4 +111,4 @@ Active development. Core conversion, licensing, GUI, CLI, and auto-updater are f
 
 ## Links
 
-- 🌐 [zforgehub.dev](https://zforgehub.dev) — Portfolio & DevHub
+- [zforgehub.dev](https://zforgehub.dev), Portfolio & DevHub
